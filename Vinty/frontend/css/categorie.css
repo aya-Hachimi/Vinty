@@ -1,0 +1,138 @@
+
+
+/* TITRE */
+.page-header {
+    margin-bottom: 30px;
+    padding-top: 20px;
+}
+
+.page-header h1 {
+    font-size: 24px;
+    color: var(--text-main);
+    margin-bottom: 10px;
+}
+
+.page-header p {
+    color: var(--text-muted);
+    font-size: 14px;
+}
+
+.search-title {
+    color: var(--primary);
+}
+
+/* FILTRES */
+.filter-inputs {
+    width: 100%;
+}
+
+.filter-inputs select {
+    width: 100%;
+    border: none;
+    outline: none;
+    background: transparent;
+    color: #64748b;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+/* GRILLE DES ANNONCES */
+.results-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+    gap: 20px;
+    margin-bottom: 40px;
+}
+
+/* CARTE */
+.annonce-card {
+    background: white;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: var(--shadow-sm);
+    transition: transform 0.2s ease;
+    cursor: pointer;
+}
+
+.annonce-card:hover {
+    transform: translateY(-5px);
+}
+
+/* IMAGE */
+.annonce-img {
+    height: 210px;
+    background-size: cover;
+    background-position: center;
+    background-color: #f1f5f9;
+    position: relative;
+}
+
+.annonce-img .badge {
+    position: absolute;
+    top: 12px;
+    left: 12px;
+    padding: 6px 10px;
+    border-radius: 6px;
+    color: white;
+    background: var(--primary);
+}
+
+/* INFORMATIONS */
+.annonce-info {
+    padding: 16px;
+}
+
+.annonce-info h3 {
+    font-size: 16px;
+    margin-bottom: 10px;
+}
+
+.annonce-info .price {
+    font-size: 19px;
+    font-weight: bold;
+    color: var(--primary);
+    margin-bottom: 10px;
+}
+
+.annonce-info .location {
+    color: #64748b;
+    font-size: 14px;
+}
+
+.annonce-info .etat {
+    color: #64748b;
+    font-size: 13px;
+    margin-top: 10px;
+}
+
+/* AUCUN RÉSULTAT */
+.no-results {
+    text-align: center;
+    padding: 50px;
+    background: white;
+    border-radius: var(--radius);
+    box-shadow: var(--shadow-sm);
+    color: var(--text-muted);
+}
+
+.no-results i {
+    font-size: 40px;
+    margin-bottom: 15px;
+    color: #cbd5e1;
+}
+
+/* RESPONSIVE */
+@media (max-width: 600px) {
+    .results-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 12px;
+    }
+
+    .annonce-img {
+        height: 150px;
+    }
+
+    .annonce-info {
+        padding: 12px;
+    }
+}

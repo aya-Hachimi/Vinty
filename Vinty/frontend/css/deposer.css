@@ -1,0 +1,26 @@
+.deposit-container { max-width: 900px; margin: 10px auto 40px; background: var(--bg-card); padding: 38px; border-radius: var(--radius); border: 1px solid var(--border); box-shadow: var(--shadow-lg); }
+.deposit-header { text-align: center; margin-bottom: 32px; }
+.deposit-header h1 { font-size: 27px; margin-bottom: 8px; }
+.deposit-header p { color: var(--text-muted); }
+.alert-error { background: rgba(239,68,68,.12); color: #dc2626; border: 1px solid rgba(239,68,68,.3); padding: 13px; border-radius: 10px; margin-bottom: 20px; font-weight: 600; }
+[data-theme="dark"] .alert-error { color: #fca5a5; }
+.form-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 22px; }
+.full-width { grid-column: 1 / -1; }
+.form-group { display: flex; flex-direction: column; gap: 8px; position: relative; }
+.form-group label { font-size: 14px; font-weight: 600; }
+.form-control { padding: 12px 15px; border: 1px solid var(--border); border-radius: 10px; font-size: 14px; background: var(--bg-soft); outline: none; color: var(--text-main); transition: .2s; width: 100%; }
+.form-control:focus { border-color: var(--primary); box-shadow: 0 0 0 3px rgba(79,70,229,.15); }
+textarea.form-control { resize: vertical; min-height: 120px; }
+.upload-zone { border: 2px dashed var(--border); border-radius: 15px; padding: 34px; text-align: center; background: var(--bg-soft); cursor: pointer; transition: .2s; position: relative; color: var(--text-muted); }
+.upload-zone:hover, .upload-zone.drag { border-color: var(--primary); background: rgba(79,70,229,.07); }
+.upload-zone > i { font-size: 38px; color: var(--primary); margin-bottom: 10px; display: block; }
+.upload-zone input[type="file"] { position: absolute; inset: 0; width: 100%; height: 100%; opacity: 0; cursor: pointer; }
+.previews { display: flex; gap: 10px; flex-wrap: wrap; margin-top: 12px; justify-content: center; }
+.previews img { width: 84px; height: 84px; object-fit: cover; border-radius: 10px; border: 2px solid var(--primary); animation: pageIn .3s both; }
+.checkbox-group { display: flex; align-items: center; gap: 10px; background: var(--bg-soft); padding: 10px 15px; border-radius: 10px; border: 1px solid var(--border); }
+.checkbox-group input { width: 18px; height: 18px; accent-color: var(--primary); }
+.checkbox-group label { font-size: 13px; color: var(--text-muted); cursor: pointer; font-weight: 500; }
+.btn-submit-ad { width: 100%; padding: 16px; background: var(--primary); color: #fff; border: none; border-radius: 12px; font-size: 16px; font-weight: 600; cursor: pointer; margin-top: 10px; transition: .2s; display: flex; justify-content: center; align-items: center; gap: 10px; }
+.btn-submit-ad:hover { background: var(--primary-hover); transform: translateY(-2px); box-shadow: 0 10px 20px rgba(79,70,229,.3); }
+.deposit-container .city-container { padding: 0; border: none; background: none; height: auto; display: block; }
+@media (max-width: 768px) { .form-grid { grid-template-columns: 1fr; } .deposit-container { padding: 20px; } }
